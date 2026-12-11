@@ -2,6 +2,6 @@
 
 # Ignore a specific file anywhere in the repo
 secrets.json
-.env
-temp/
-.tmp/
+*.env
+temp
+.tmp
