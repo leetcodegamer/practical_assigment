@@ -1,0 +1,7 @@
+# Comments start with a hash symbol
+
+# Ignore a specific file anywhere in the repo
+secrets.json
+.env
+temp/
+.tmp/
